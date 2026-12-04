@@ -487,6 +487,45 @@ h1, h2, h3, h4 { line-height: 1.2; font-weight: 700; }
 
 .cv-main { display: flex; flex-direction: column; gap: 3rem; }
 
+.cv-skill-description {
+  color: var(--text-secondary);
+  font-size: 0.83rem;
+  line-height: 1.6;
+}
+
+.cv-tag-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0.6rem 1rem;
+  padding: 1.5rem;
+  background: var(--gradient-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+}
+
+.cv-tag {
+  max-width: 100%;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.35;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.cv-tag-medium {
+  color: var(--accent-purple);
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.cv-tag-large {
+  color: var(--accent-blue);
+  font-size: clamp(1.3rem, 3vw, 1.65rem);
+  font-weight: 700;
+}
+
 .cv-section-title {
   font-size: 0.8rem;
   text-transform: uppercase;
